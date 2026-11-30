@@ -51,6 +51,7 @@
     "access": "public"
   },
   "scripts": {
+    "coverage": "node --test --experimental-test-coverage test/*.test.js",
     "test": "node --test test/*.test.js"
   },
   "author": {
