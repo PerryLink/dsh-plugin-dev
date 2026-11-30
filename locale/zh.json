@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "插件开发",
+    "description": "DSH 插件开发流程的统一入口：一条 dsh-dev 命令把 new、check、tools、test、submit、upgrade 六个动作转交给家族既有工具，全局装一次即可。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin Dev",
+    "description": "One entry point for the DeepSeek Harness plugin development loop: dsh-dev dispatches new, check, tools, test, submit and upgrade to the family's existing tools, so one global install covers every step."
+  }
+}
