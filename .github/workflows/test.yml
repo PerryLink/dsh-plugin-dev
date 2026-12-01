@@ -7,7 +7,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        node: [20, 24]
+        # pnpm 11 requires Node >= 22 (it imports node:sqlite); Node 20 is also
+        # below the engines floor (>=24.9.0), so it cannot run this gate.
+        node: [22, 24]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
