@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugin-dev-hero-en-dark.webp">
-  <img src="docs/assets/dsh-plugin-dev-hero-en-light.webp" width="100%" alt="dsh-plugin-dev: seis ações em um único comando dsh-dev — quatro delegações às ferramentas da família, test executando add / dump-config / remove em um DSH_HOME temporário, submit percorrendo a escada de verificadores, e um único exit 0 / 1 / 2 / 3">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-hero-en-light.webp" width="100%" alt="dsh-plugin-dev: seis ações em um único comando dsh-dev — quatro delegações às ferramentas da família, test executando add / dump-config / remove em um DSH_HOME temporário, submit percorrendo a escada de verificadores, e um único exit 0 / 1 / 2 / 3">
 </picture>
 
 # dsh-plugin-dev
@@ -38,11 +38,11 @@ npx dsh-plugin-dev --help  # ou experimente sem instalar
 O pacote se chama `dsh-plugin-dev` e o comando se chama `dsh-dev` de propósito: o `dsh-primer` já ocupa um executável `dsh-plugin-dev`, e um nome mais curto permite que os dois convivam. E como não é um plugin DSH — não monta profile, não precisa de `cordis.patch.yml` e não vive dentro do processo anfitrião — é apenas uma CLI Node comum, que encerra ao terminar.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugin-dev-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-plugin-dev-flow-v5-light.svg" width="100%" alt="Árvore de despacho do dsh-plugin-dev: a raiz argv se abre em duas subárvores de profundidades diferentes — quatro delegações à esquerda (new / check / tools / upgrade) e os dois comandos que este repositório orquestra à direita (a cadeia de seis passos do test em um DSH_HOME temporário e a escada de cinco níveis do submit); ambas retornam um process.exitCode 0 / 1 / 2 / 3">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-flow-v5-light.svg" width="100%" alt="Árvore de despacho do dsh-plugin-dev: a raiz argv se abre em duas subárvores de profundidades diferentes — quatro delegações à esquerda (new / check / tools / upgrade) e os dois comandos que este repositório orquestra à direita (a cadeia de seis passos do test em um DSH_HOME temporário e a escada de cinco níveis do submit); ambas retornam um process.exitCode 0 / 1 / 2 / 3">
 </picture>
 
-![dsh-plugin-dev: execução real de terminal](docs/assets/dsh-plugin-dev-demo.gif)
+![dsh-plugin-dev: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-demo.gif)
 
 *Repetição animada de uma execução real deste repositório (2026-11-21).*
 

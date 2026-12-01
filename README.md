@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugin-dev-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-plugin-dev-hero-zh-light.webp" width="100%" alt="dsh-plugin-dev：六个动作共用一条 dsh-dev 命令——四条转交家族工具，test 在临时 DSH_HOME 里跑 add / dump-config / remove，submit 逐级找检查器，统一 exit 0 / 1 / 2 / 3">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-hero-zh-light.webp" width="100%" alt="dsh-plugin-dev：六个动作共用一条 dsh-dev 命令——四条转交家族工具，test 在临时 DSH_HOME 里跑 add / dump-config / remove，submit 逐级找检查器，统一 exit 0 / 1 / 2 / 3">
 </picture>
 
 # dsh-plugin-dev
@@ -38,14 +38,14 @@ npx dsh-plugin-dev --help  # 或者免安装直接试用
 包名叫 `dsh-plugin-dev`、命令叫 `dsh-dev`，这是刻意的：`dsh-primer` 已经占用了一个 `dsh-plugin-dev` 可执行文件，换个短名才能并存。也正因为它不是 DSH 插件——不挂载 profile、不需要 `cordis.patch.yml`、不在宿主进程里常驻——它只是一条普通的 Node 命令行工具，跑完就退出。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugin-dev-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-plugin-dev-flow-v5-light.svg" width="100%" alt="dsh-plugin-dev 派发树：argv 入口分成两棵不等深的子树——左边四条转交（new / check / tools / upgrade），右边是本仓编排（test 的六步临时 DSH_HOME 链、submit 的五级检查器阶梯），最后汇入 process.exitCode 的 0 / 1 / 2 / 3">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-flow-v5-light.svg" width="100%" alt="dsh-plugin-dev 派发树：argv 入口分成两棵不等深的子树——左边四条转交（new / check / tools / upgrade），右边是本仓编排（test 的六步临时 DSH_HOME 链、submit 的五级检查器阶梯），最后汇入 process.exitCode 的 0 / 1 / 2 / 3">
 </picture>
 
 ## 三步上手
 
 
-![dsh-plugin-dev 真实终端运行](docs/assets/dsh-plugin-dev-demo.gif)
+![dsh-plugin-dev 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-demo.gif)
 
 *本仓库真实运行的动图回放（2026-11-21）。*
 

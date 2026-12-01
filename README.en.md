@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugin-dev-hero-en-dark.webp">
-  <img src="docs/assets/dsh-plugin-dev-hero-en-light.webp" width="100%" alt="dsh-plugin-dev: six actions behind one dsh-dev command — four hand-offs to the family tools, test running add / dump-config / remove in a temp DSH_HOME, submit walking the checker ladder, all ending in exit 0 / 1 / 2 / 3">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-hero-en-light.webp" width="100%" alt="dsh-plugin-dev: six actions behind one dsh-dev command — four hand-offs to the family tools, test running add / dump-config / remove in a temp DSH_HOME, submit walking the checker ladder, all ending in exit 0 / 1 / 2 / 3">
 </picture>
 
 # dsh-plugin-dev
@@ -38,14 +38,14 @@ npx dsh-plugin-dev --help  # or run it without installing
 The package is called `dsh-plugin-dev` and the command is called `dsh-dev` on purpose: `dsh-primer` already owns a `dsh-plugin-dev` executable, so a shorter name lets both coexist. And because it is not a DSH plugin — it mounts no profile, needs no `cordis.patch.yml`, and never lives inside the host process — it is just a plain Node CLI that exits when done.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugin-dev-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-plugin-dev-flow-v5-light.svg" width="100%" alt="dsh-plugin-dev dispatch tree: one argv root splits into two subtrees of different depth — four hand-offs on the left (new / check / tools / upgrade) and the two commands this repo orchestrates on the right (test's six-step temp-DSH_HOME chain, submit's five-rung checker ladder); both return one process.exitCode 0 / 1 / 2 / 3">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-flow-v5-light.svg" width="100%" alt="dsh-plugin-dev dispatch tree: one argv root splits into two subtrees of different depth — four hand-offs on the left (new / check / tools / upgrade) and the two commands this repo orchestrates on the right (test's six-step temp-DSH_HOME chain, submit's five-rung checker ladder); both return one process.exitCode 0 / 1 / 2 / 3">
 </picture>
 
 ## Three-step setup
 
 
-![dsh-plugin-dev: real terminal run](docs/assets/dsh-plugin-dev-demo.gif)
+![dsh-plugin-dev: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-demo.gif)
 
 *Animated replay of a real run in this repository (2026-11-21).*
 

@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugin-dev-hero-en-dark.webp">
-  <img src="docs/assets/dsh-plugin-dev-hero-en-light.webp" width="100%" alt="dsh-plugin-dev: एक ही dsh-dev कमांड में छह क्रियाएँ — चार काम परिवार के टूल्स को, test अस्थायी DSH_HOME में add / dump-config / remove चलाता है, submit चेकर की सीढ़ी चढ़ता है, और अंत में exit 0 / 1 / 2 / 3">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-hero-en-light.webp" width="100%" alt="dsh-plugin-dev: एक ही dsh-dev कमांड में छह क्रियाएँ — चार काम परिवार के टूल्स को, test अस्थायी DSH_HOME में add / dump-config / remove चलाता है, submit चेकर की सीढ़ी चढ़ता है, और अंत में exit 0 / 1 / 2 / 3">
 </picture>
 
 # dsh-plugin-dev
@@ -38,11 +38,11 @@ npx dsh-plugin-dev --help  # या बिना इंस्टॉल किए
 पैकेज का नाम `dsh-plugin-dev` और कमांड का नाम `dsh-dev` जानबूझकर अलग है: `dsh-primer` पहले से एक `dsh-plugin-dev` एक्ज़ीक्यूटेबल रखता है, और छोटा नाम दोनों को साथ चलने देता है। और चूँकि यह DSH प्लगइन नहीं है — कोई profile माउंट नहीं करता, `cordis.patch.yml` की ज़रूरत नहीं, होस्ट प्रोसेस में नहीं रहता — यह बस एक साधारण Node CLI है जो काम पूरा होते ही बंद हो जाती है।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-plugin-dev-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-plugin-dev-flow-v5-light.svg" width="100%" alt="dsh-plugin-dev डिस्पैच ट्री: argv रूट दो अलग गहराई की उप-शाखाओं में बँटता है — बाईं ओर चार हस्तांतरण (new / check / tools / upgrade), दाईं ओर वे दो कमांड जो यह रिपॉज़िटरी खुद ऑर्केस्ट्रेट करता है (test की अस्थायी DSH_HOME में छह-चरणीय श्रृंखला और submit की पाँच-स्तरीय चेकर सीढ़ी); दोनों एक ही process.exitCode 0 / 1 / 2 / 3 लौटाते हैं">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-flow-v5-light.svg" width="100%" alt="dsh-plugin-dev डिस्पैच ट्री: argv रूट दो अलग गहराई की उप-शाखाओं में बँटता है — बाईं ओर चार हस्तांतरण (new / check / tools / upgrade), दाईं ओर वे दो कमांड जो यह रिपॉज़िटरी खुद ऑर्केस्ट्रेट करता है (test की अस्थायी DSH_HOME में छह-चरणीय श्रृंखला और submit की पाँच-स्तरीय चेकर सीढ़ी); दोनों एक ही process.exitCode 0 / 1 / 2 / 3 लौटाते हैं">
 </picture>
 
-![dsh-plugin-dev का असली टर्मिनल रन](docs/assets/dsh-plugin-dev-demo.gif)
+![dsh-plugin-dev का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-demo.gif)
 
 *इस रिपॉज़िटरी के असली रन का एनिमेटेड रीप्ले (2026-11-21)।*
 
