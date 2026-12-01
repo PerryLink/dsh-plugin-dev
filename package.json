@@ -25,7 +25,8 @@
     "locale/*.json"
   ],
   "engines": {
-    "node": ">=24.9.0"
+    "node": ">=24.9.0",
+    "dsh": ">=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.3.0-0"
   },
   "dependencies": {
     "dsh-plugin-ready": "0.2.2",
@@ -52,7 +53,8 @@
   },
   "scripts": {
     "coverage": "node --test --experimental-test-coverage test/*.test.js",
-    "test": "node --test test/*.test.js"
+    "test": "node --test test/*.test.js",
+    "check": "pnpm test"
   },
   "author": {
     "name": "PerryLink",
