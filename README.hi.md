@@ -11,6 +11,8 @@
 
 DeepSeek Harness प्लगइन लेखकों के लिए पतला डिस्पैचर: छह क्रियाएँ उन टूल्स की ओर जाती हैं जो परिवार पहले से देता है, और इसे इंस्टॉल करने पर सिर्फ़ एक एक्ज़ीक्यूटेबल `dsh-dev` जुड़ता है — कोई कॉन्फ़िग फ़ाइल नहीं, कोई डेमन नहीं, काम खत्म होते ही बंद।
 
+अंतिम सत्यापन: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+
 [इंस्टॉल](#तीन-चरणों-में-शुरुआत) · [कॉन्फ़िगरेशन](#कॉन्फ़िगरेशन) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
@@ -45,7 +47,6 @@ npx dsh-plugin-dev --help  # या बिना इंस्टॉल किए
 ![dsh-plugin-dev का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-demo.gif)
 
 *इस रिपॉज़िटरी के असली रन का एनिमेटेड रीप्ले (2026-11-21)।*
-
 
 ## तीन चरणों में शुरुआत
 

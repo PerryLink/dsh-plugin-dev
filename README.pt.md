@@ -11,6 +11,8 @@
 
 Um despachante fino para autores de plugins do DeepSeek Harness: seis ações apontam para ferramentas que a família já publica, e instalá-lo adiciona exatamente um executável, `dsh-dev` — sem arquivo de configuração, sem daemon, sai ao terminar.
 
+Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+
 [Instalação](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
@@ -45,7 +47,6 @@ O pacote se chama `dsh-plugin-dev` e o comando se chama `dsh-dev` de propósito:
 ![dsh-plugin-dev: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-demo.gif)
 
 *Repetição animada de uma execução real deste repositório (2026-11-21).*
-
 
 ## Instalação em três passos
 

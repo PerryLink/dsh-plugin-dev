@@ -11,6 +11,8 @@
 
 A thin dispatcher for DeepSeek Harness plugin authors: six actions point at tools the family already ships, and installing it adds exactly one executable, `dsh-dev` — no config file, no daemon, exits when done.
 
+Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
@@ -43,7 +45,6 @@ The package is called `dsh-plugin-dev` and the command is called `dsh-dev` on pu
 </picture>
 
 ## Three-step setup
-
 
 ![dsh-plugin-dev: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-demo.gif)
 
