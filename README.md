@@ -11,7 +11,7 @@
 
 面向 DeepSeek Harness 插件作者的薄分发器：六个动作指向家族里已经做好的工具，装完只多一个 `dsh-dev` 可执行文件，没有配置文件，不常驻，跑完即退。
 
-最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-alpha.1`（2026-12-12）。
 
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
