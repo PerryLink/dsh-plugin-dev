@@ -1,0 +1,93 @@
+{
+  "schema": "dsh-capture/v1",
+  "repository": "dsh-plugin-dev",
+  "storyboard": [
+    "$ node bin/dsh-dev.js check /tmp/cli-card-demo"
+  ],
+  "commands": [
+    "node bin/dsh-dev.js check /tmp/cli-card-demo"
+  ],
+  "size": {
+    "hero": "1440x900"
+  },
+  "illustrative": true,
+  "illustrativeNote": "Only the generated hero / structure / demo artwork under docs/assets is illustrative. The realCaptures entry below is a REAL screenshot of the DeepSeek Harness Web UI rendering a genuine CLI run captured through the toolview pipeline (the session is a host-validated v4 fixture built from the real output).",
+  "realCaptures": [
+    {
+      "path": "docs/assets/dsh-plugin-dev-tool-card-2026-12-13.png",
+      "kind": "tool-result-card",
+      "real": true,
+      "illustrative": false,
+      "surface": "DeepSeek Harness Web UI conversation: completed turn -> \"执行了命令\" shell-command activity group -> bash tool-result card (terminal card with command, cwd and real output)",
+      "dsh_version": "dsh-v0.3.0-rc.1",
+      "captured_at": "2026-12-13T14:53:07.931Z",
+      "viewport": "1440x900",
+      "browser": "Chromium headless 149.0.7827.55 via Playwright 1.61.1 (--no-sandbox)",
+      "session_id": "toolview-dsh-plugin-dev-20261213",
+      "session_fixture": "built under an isolated DSH_HOME (mktemp -d /tmp/cli-card-home-XXXX) and not committed; the screenshot, this record and the inline spec are the committed evidence",
+      "session_builder": "make-session.mjs from the toolview capture pipeline, validated before write with the shipped v4 reader restoreReleasedV4Artifact",
+      "tool": "bash",
+      "tool_args": {
+        "command": "node bin/dsh-dev.js check /tmp/cli-card-demo",
+        "description": "Static-check a scaffolded DSH plugin"
+      },
+      "command": "node bin/dsh-dev.js check /tmp/cli-card-demo",
+      "cwd": "/mnt/d/Projects/dsh/plugins/dsh-plugin-dev",
+      "generation_command": "DSH_HOME=<isolated> node --import tsx/esm apps/cli/src/bin.ts web --no-open --port 3197  # then node capture-bash.mjs <token-url-file> <session-id> bash <out.png> <facts.json>",
+      "pipeline_doc": "00-live/fleet-2026-12-13/assets/toolview-capture/README.md",
+      "input_construction": "The session is a replay fixture: the bash tool call's arguments are the real command `node bin/dsh-dev.js check /tmp/cli-card-demo` run from the repository root, and the tool/result text is the genuine stdout/stderr/exit-code of that real local run, shaped exactly like the host renderResult() (stdout, marked [stderr] section, [exit code: N] only on failure). the checked target is a demo-plugin skeleton created by dsh-dev new. No output line was invented.",
+      "spec": {
+        "id": "toolview-dsh-plugin-dev-20261213",
+        "cwd": "/mnt/d/Projects/dsh/plugins/dsh-plugin-dev",
+        "createdAt": 1797173000000,
+        "title": "用 dsh-dev check 静态检查一个插件骨架",
+        "prompt": "帮我检查一下这个插件骨架的静态契约是否齐全。",
+        "steps": [
+          {
+            "tool": "bash",
+            "args": {
+              "command": "node bin/dsh-dev.js check /tmp/cli-card-demo",
+              "description": "Static-check a scaffolded DSH plugin"
+            },
+            "result": "dsh-ready 0.2.2\ntarget: /tmp/cli-card-demo\nR1 PASS package.json exists and is valid JSON\nR2 PASS name: demo-plugin\nR3 PASS version: 0.1.0\nR4 PASS description is present\nR5 PASS license: Apache-2.0\nR6 PASS entry: ./index.js\nR7 PASS dsh.bundle is present\nR8 PASS patch file: ./cordis.patch.yml\nR9 PASS no dsh.client declared\nR10 PASS engines.dsh: >=0.2.0 <0.3.0\nR11 PASS engines.node: >=20\nR12 PASS dsh.manifestVersion: 1\nR18 PASS engines.dsh is the install-time carrier\nR13 WARN repository is missing\nR14 PASS README.md is present\nR15 PASS LICENSE is present\nR16 PASS no dsh grade/score/rank/level field\n\nstatic: pass-with-warnings (16 pass, 1 warn, 0 fail)\nhost: not-run (static preflight only; use test-drive for a real host install)\nhost X is a contract check, not C3; use test-drive for a real install\nnot claimed: host install / security audit / performance / certification\n"
+          }
+        ],
+        "finalText": "这是 dsh-dev check 的真实输出：R1–R18 逐条给出 PASS/WARN，最后一行说明它只做静态预检，不声称 host 安装或安全审计。"
+      },
+      "selectors": {
+        "bash_card": "[data-sample=\"bash\"]",
+        "bash_card_ok": "[data-sample=\"bash\"][data-state=\"ok\"]",
+        "expand_turn_process": "button[data-turn-process]",
+        "expand_tool_group": "button[data-process-activity=\"commands\"]",
+        "expand_card": "[data-sample=\"bash\"] [data-disclosure-row]"
+      },
+      "assertions": [
+        "the fixture session declares exactly 1 tool call; the capture targets its single keyed bash toolview card [data-sample=\"bash\"]",
+        "card data-state == \"ok\" (data-variant \"bash\")",
+        "card innerText contains the real command and its real output: \"the R1–R18 static check lines (16 pass / 1 warn / 0 fail) and the static preflight summary\"",
+        "the command's real local exit code was 0 and no [exit code] marker is present in the result text",
+        "the checked target is a demo-plugin skeleton created by dsh-dev new",
+        "zero page errors; viewport 1440x900; PNG <= 400 KB"
+      ],
+      "fact_checks": {
+        "card_state": "ok",
+        "card_variant": "bash",
+        "card_text_samples": [
+          "R1 PASS package.json",
+          "static: pass-with-warnings",
+          "not claimed: host install"
+        ],
+        "page_errors": 0,
+        "png_bytes": 107088,
+        "png_within_400kb": true
+      },
+      "image_sha256": "8bcf7432ac5579c206bbbf9a91eba726650db3f745441a1f01ab37bda77c9c4b",
+      "image_bytes": 107088,
+      "spec_sha256": "193cf6e2c57951f190a598871c040a77e5e10e1b920d9098df706a04bffe9033",
+      "session_fixture_sha256": "f1132ed3305b1cc013b88246035862e905ead09560a7f37124ad6f4da4decaf5",
+      "alt": "dsh-plugin-dev real tool-result card: the bash tool-row expanded in the DeepSeek Harness Web UI, showing the genuine R1–R18 static check output of node bin/dsh-dev.js check",
+      "caption": "Real screenshot (2026-12-13, DSH dsh-v0.3.0-rc.1): the DeepSeek Harness Web UI rendering the bash tool-result card for node bin/dsh-dev.js check, really executed in this repository against a demo-plugin skeleton created by dsh-dev new. The session is a host-validated v4 fixture built from that real output, rendered under an isolated DSH_HOME and captured with Playwright — not a mockup."
+    }
+  ],
+  "heroRealCapture": "docs/assets/dsh-plugin-dev-tool-card-2026-12-13.png"
+}

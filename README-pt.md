@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-hero-en-light.webp" width="100%" alt="dsh-plugin-dev: seis ações em um único comando dsh-dev — quatro delegações às ferramentas da família, test executando add / dump-config / remove em um DSH_HOME temporário, submit percorrendo a escada de verificadores, e um único exit 0 / 1 / 2 / 3">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-tool-card-2026-12-13.png" width="100%" alt="dsh-plugin-dev cartão real de resultado de ferramenta (interface Web do DeepSeek Harness): a chamada bash expandida mostrando a saída real de node bin/dsh-dev.js check — as linhas de verificação estática R1–R18 (16 pass / 1 warn / 0 fail) e o resumo do preflight">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): a interface Web do DeepSeek Harness exibindo o cartão de resultado da ferramenta <code>bash</code> — o comando <code>node bin/dsh-dev.js check /tmp/cli-card-demo</code> foi realmente executado neste repositório e o cartão mostra a sua saída genuína (as linhas de verificação estática R1–R18 (16 pass / 1 warn / 0 fail) e o resumo do preflight); o alvo verificado é um esqueleto demo-plugin criado por <code>dsh-dev new</code>. A sessão foi construída como um fixture v4 validado pelo host a partir dessa saída real, renderizada num <code>DSH_HOME</code> isolado e capturada com Playwright; o comando, os seletores, as asserções e o sha256 estão registrados no <code>capture.json</code> na raiz do repositório. A imagem hero gerada continua a ser um recurso ilustrativo mantido em <code>docs/assets/</code> para links antigos.</sub>
 
 # dsh-plugin-dev
 

@@ -1,0 +1,68 @@
+[
+  {
+    "path": "docs/assets/dsh-plugin-dev-demo.gif",
+    "kind": "demo",
+    "alt": "Animated dsh-plugin-dev terminal session",
+    "caption": "Illustrative mockup: generated artwork retained for external links; the README image is now the real tool-result-card screenshot.",
+    "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-plugin-dev-flow-v5-dark.svg",
+    "kind": "structure",
+    "alt": "dsh-plugin-dev structure diagram v5 (dark)",
+    "caption": "Illustrative mockup: generated artwork retained for external links; the README image is now the real tool-result-card screenshot.",
+    "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-plugin-dev-flow-v5-light.svg",
+    "kind": "structure",
+    "alt": "dsh-plugin-dev structure diagram v5 (light)",
+    "caption": "Illustrative mockup: generated artwork retained for external links; the README image is now the real tool-result-card screenshot.",
+    "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-plugin-dev-hero-en-dark.webp",
+    "kind": "hero",
+    "alt": "dsh-plugin-dev generated hero banner (English, dark)",
+    "caption": "Illustrative mockup: generated artwork retained for external links; the README image is now the real tool-result-card screenshot.",
+    "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-plugin-dev-hero-en-light.webp",
+    "kind": "hero",
+    "alt": "dsh-plugin-dev generated hero banner (English, light)",
+    "caption": "Illustrative mockup: generated artwork retained for external links; the README image is now the real tool-result-card screenshot.",
+    "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-plugin-dev-hero-zh-dark.webp",
+    "kind": "hero",
+    "alt": "dsh-plugin-dev generated hero banner (Chinese, dark)",
+    "caption": "Illustrative mockup: generated artwork retained for external links; the README image is now the real tool-result-card screenshot.",
+    "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-plugin-dev-hero-zh-light.webp",
+    "kind": "hero",
+    "alt": "dsh-plugin-dev generated hero banner (Chinese, light)",
+    "caption": "Illustrative mockup: generated artwork retained for external links; the README image is now the real tool-result-card screenshot.",
+    "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-plugin-dev-tool-card-2026-12-13.png",
+    "kind": "tool-result-card",
+    "alt": "dsh-plugin-dev real tool-result card: the bash tool-row expanded in the DeepSeek Harness Web UI, showing the genuine R1–R18 static check output of node bin/dsh-dev.js check",
+    "caption": "Real screenshot (2026-12-13, DSH dsh-v0.3.0-rc.1): the DeepSeek Harness Web UI rendering the bash tool-result card for node bin/dsh-dev.js check, really executed in this repository against a demo-plugin skeleton created by dsh-dev new. The session is a host-validated v4 fixture built from that real output, rendered under an isolated DSH_HOME and captured with Playwright — not a mockup.",
+    "real": true,
+    "illustrative": false,
+    "dsh_version": "dsh-v0.3.0-rc.1",
+    "captured_at": "2026-12-13T14:53:07.931Z",
+    "viewport": "1440x900",
+    "session_id": "toolview-dsh-plugin-dev-20261213",
+    "session_fixture": "built under an isolated DSH_HOME (mktemp -d /tmp/cli-card-home-XXXX) and not committed; the screenshot, this record and the inline spec are the committed evidence",
+    "generation_command": "DSH_HOME=<isolated> node --import tsx/esm apps/cli/src/bin.ts web --no-open --port 3197  # then node capture-bash.mjs <token-url-file> <session-id> bash <out.png> <facts.json>",
+    "input_construction": "The session is a replay fixture: the bash tool call's arguments are the real command `node bin/dsh-dev.js check /tmp/cli-card-demo` run from the repository root, and the tool/result text is the genuine stdout/stderr/exit-code of that real local run, shaped exactly like the host renderResult() (stdout, marked [stderr] section, [exit code: N] only on failure). the checked target is a demo-plugin skeleton created by dsh-dev new. No output line was invented.",
+    "image_sha256": "8bcf7432ac5579c206bbbf9a91eba726650db3f745441a1f01ab37bda77c9c4b",
+    "image_bytes": 107088
+  }
+]

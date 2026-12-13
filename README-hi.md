@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-hero-en-light.webp" width="100%" alt="dsh-plugin-dev: एक ही dsh-dev कमांड में छह क्रियाएँ — चार काम परिवार के टूल्स को, test अस्थायी DSH_HOME में add / dump-config / remove चलाता है, submit चेकर की सीढ़ी चढ़ता है, और अंत में exit 0 / 1 / 2 / 3">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-tool-card-2026-12-13.png" width="100%" alt="dsh-plugin-dev वास्तविक टूल-परिणाम कार्ड (DeepSeek Harness Web UI): खुला bash कॉल जो node bin/dsh-dev.js check का असली आउटपुट दिखाता है — R1–R18 स्टैटिक जाँच पंक्तियाँ (16 pass / 1 warn / 0 fail) और preflight सारांश">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): DeepSeek Harness Web UI में <code>bash</code> टूल-परिणाम कार्ड का वास्तविक रेंडर — कमांड <code>node bin/dsh-dev.js check /tmp/cli-card-demo</code> इस रिपॉज़िटरी में सचमुच चलाया गया और कार्ड उसका असली आउटपुट दिखाता है (R1–R18 स्टैटिक जाँच पंक्तियाँ (16 pass / 1 warn / 0 fail) और preflight सारांश); जाँचा गया लक्ष्य <code>dsh-dev new</code> से बना demo-plugin ढाँचा है। सत्र इसी वास्तविक आउटपुट से बने host-validated v4 fixture के रूप में बनाया गया, अलग <code>DSH_HOME</code> में रेंडर हुआ और Playwright से कैप्चर किया गया; कमांड, सिलेक्टर, assertions और sha256 रिपॉज़िटरी रूट के <code>capture.json</code> में दर्ज हैं। जनरेट किया गया hero अब भी एक illustrative संपत्ति है जो पुराने लिंक के लिए <code>docs/assets/</code> में रखी गई है।</sub>
 
 # dsh-plugin-dev
 

@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-hero-zh-light.webp" width="100%" alt="dsh-plugin-dev：六个动作共用一条 dsh-dev 命令——四条转交家族工具，test 在临时 DSH_HOME 里跑 add / dump-config / remove，submit 逐级找检查器，统一 exit 0 / 1 / 2 / 3">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-tool-card-2026-12-13.png" width="100%" alt="dsh-plugin-dev 真实工具结果卡片（DeepSeek Harness Web UI）：展开的 bash 调用，显示 node bin/dsh-dev.js check 的真实输出——R1–R18 逐条 PASS/WARN 的静态检查结果（16 pass / 1 warn / 0 fail）">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：DeepSeek Harness Web UI 中 <code>bash</code> 工具结果卡片的真实渲染——命令 <code>node bin/dsh-dev.js check /tmp/cli-card-demo</code> 在本仓目录里真实执行，卡片显示它的真实输出（R1–R18 逐条 PASS/WARN 的静态检查结果（16 pass / 1 warn / 0 fail））；检查对象是用 <code>dsh-dev new</code> 生成的 demo-plugin 骨架。会话由这次真实输出构建成 v4 fixture，经宿主校验后在隔离 <code>DSH_HOME</code> 中渲染，并由 Playwright 截取；命令、选择器、断言与 sha256 记录在仓库根目录的 <code>capture.json</code>。原来的生成式 hero 仍是示意素材，保留在 <code>docs/assets/</code> 供旧链接使用。</sub>
 
 # dsh-plugin-dev
 
