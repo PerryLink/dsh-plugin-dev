@@ -6,6 +6,8 @@
 
 # dsh-plugin-dev
 
+Versão atual `0.3.9`.
+
 **Um comando cobre todo o ciclo do plugin DSH: scaffold, preflight, teste de fumaça e checagem antes da publicação.**
 
 Um despachante fino para autores de plugins do DeepSeek Harness: seis ações apontam para ferramentas que a família já publica, e instalá-lo adiciona exatamente um executável, `dsh-dev` — sem arquivo de configuração, sem daemon, sai ao terminar.
@@ -239,23 +241,14 @@ As imagens são geradas por programa e podem ser regeneradas:
 python scripts/gen-readme-assets.py   # escreve hero-{zh,en}-{light,dark}.webp e flow-v5-{light,dark}.svg
 ```
 
-## Família e créditos
-
-Este projeto faz parte da cadeia de ferramentas de plugins DSH da PerryLink (tudo Apache-2.0): `dsh-plugin-start` cuida do scaffold, `dsh-plugin-ready` do preflight, `dsh-plugin-tools` da cadeia de ferramentas, e `dsh-dev` reúne tudo em um único ponto de entrada. Se ele economiza algumas teclas, **deixe uma estrela** — não desbloqueia nada, mas ajuda o próximo autor de plugins a encontrá-lo.
-
-## Licença
-
-[LICENSE](LICENSE) (Apache License 2.0) © 2026 dsh-plugin-dev contributors
-
-<p align="center"><sub>Apache-2.0 · Ferramenta comunitária, sem vínculo com a DeepSeek.</sub></p>
-
 ## Compatibilidade
 
 - DeepSeek Harness: `dsh-v0.3.0-rc.1` (verificado em 2026-12-13)
 - Requisitos de Node e runtime: ver `package.json#engines`
 
+## Família e créditos
 
-## Família e agradecimentos
+Este projeto faz parte da cadeia de ferramentas de plugins DSH da PerryLink (tudo Apache-2.0): `dsh-plugin-start` cuida do scaffold, `dsh-plugin-ready` do preflight, `dsh-plugin-tools` da cadeia de ferramentas, e `dsh-dev` reúne tudo em um único ponto de entrada. Se ele economiza algumas teclas, **deixe uma estrela** — não desbloqueia nada, mas ajuda o próximo autor de plugins a encontrá-lo.
 
 <details>
 <summary>Expandir todos os plugins</summary>
@@ -363,3 +356,9 @@ Este projeto faz parte da cadeia de ferramentas de plugins DSH da PerryLink (tud
 | **[dsh-warranty-calc](https://github.com/PerryLink/dsh-warranty-calc)** |  |
 
 </details>
+
+## Licença
+
+[LICENSE](LICENSE) (Apache License 2.0) © 2026 dsh-plugin-dev contributors
+
+<p align="center"><sub>Apache-2.0 · Ferramenta comunitária, sem vínculo com a DeepSeek.</sub></p>

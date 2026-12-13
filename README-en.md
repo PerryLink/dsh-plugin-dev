@@ -6,6 +6,8 @@
 
 # dsh-plugin-dev
 
+Current version `0.3.9`.
+
 **One command covers the whole DSH plugin loop — scaffold, preflight, smoke test, pre-release check.**
 
 A thin dispatcher for DeepSeek Harness plugin authors: six actions point at tools the family already ships, and installing it adds exactly one executable, `dsh-dev` — no config file, no daemon, exits when done.
@@ -239,23 +241,14 @@ Images are generated programmatically and can be regenerated:
 python scripts/gen-readme-assets.py   # writes hero-{zh,en}-{light,dark}.webp and flow-v5-{light,dark}.svg
 ```
 
-## Family & credits
-
-This project is part of the PerryLink DSH plugin toolchain (all Apache-2.0): `dsh-plugin-start` handles scaffolding, `dsh-plugin-ready` handles preflight, `dsh-plugin-tools` handles the toolchain, and `dsh-dev` folds them into one entry point. If it saves you a few keystrokes, **give it a star** — it unlocks nothing, but it helps the next plugin author find it.
-
-## License
-
-[LICENSE](LICENSE) (Apache License 2.0) © 2026 dsh-plugin-dev contributors
-
-<p align="center"><sub>Apache-2.0 · Community tool, not affiliated with DeepSeek.</sub></p>
-
 ## Compatibility
 
 - DeepSeek Harness: `dsh-v0.3.0-rc.1` (verified 2026-12-13)
 - Node and runtime requirements: see `package.json#engines`
 
+## Family & credits
 
-## Family & thanks
+This project is part of the PerryLink DSH plugin toolchain (all Apache-2.0): `dsh-plugin-start` handles scaffolding, `dsh-plugin-ready` handles preflight, `dsh-plugin-tools` handles the toolchain, and `dsh-dev` folds them into one entry point. If it saves you a few keystrokes, **give it a star** — it unlocks nothing, but it helps the next plugin author find it.
 
 <details>
 <summary>Expand all plugins</summary>
@@ -363,3 +356,9 @@ This project is part of the PerryLink DSH plugin toolchain (all Apache-2.0): `ds
 | **[dsh-warranty-calc](https://github.com/PerryLink/dsh-warranty-calc)** |  |
 
 </details>
+
+## License
+
+[LICENSE](LICENSE) (Apache License 2.0) © 2026 dsh-plugin-dev contributors
+
+<p align="center"><sub>Apache-2.0 · Community tool, not affiliated with DeepSeek.</sub></p>
