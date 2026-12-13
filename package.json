@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-dev",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "One command for the DeepSeek Harness plugin developer workflow.",
   "license": "Apache-2.0",
   "type": "module",
@@ -16,10 +16,10 @@
     "src",
     "LICENSE",
     "README.md",
-    "README.en.md",
-    "README.es.md",
-    "README.pt.md",
-    "README.hi.md",
+    "README-en.md",
+    "README-es.md",
+    "README-pt.md",
+    "README-hi.md",
     "docs/assets/*",
     "CHANGELOG.md",
     "locale/*.json"
