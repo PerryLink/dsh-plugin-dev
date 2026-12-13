@@ -253,7 +253,7 @@ Este proyecto forma parte de la cadena de herramientas de plugins DSH de PerryLi
 ## Compatibilidad
 
 - DeepSeek Harness: `dsh-v0.3.0-rc.1` (verificado el 2026-12-13)
-- Requisitos de Node y runtime: ver `package.json#engines`; contrato del host en `docs/compatibility.md`
+- Requisitos de Node y runtime: ver `package.json#engines`
 
 
 ## Familia y agradecimientos
