@@ -46,9 +46,9 @@ npx dsh-plugin-dev --help  # 或者免安装直接试用
 
 ## 三步上手
 
-![dsh-plugin-dev 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-demo.gif)
+![dsh-plugin-dev 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-demo.gif)
 
-*本仓库真实运行的动图回放（2026-11-21）。*
+*示意动图（Illustrative mockup，2026-11-21 由真实命令输出渲染；不是真实截图）。*
 
 1. **安装**（Node `>=24.9.0`）：
 

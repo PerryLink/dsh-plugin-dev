@@ -44,9 +44,9 @@ npx dsh-plugin-dev --help  # या बिना इंस्टॉल किए
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-flow-v5-light.svg" width="100%" alt="dsh-plugin-dev डिस्पैच ट्री: argv रूट दो अलग गहराई की उप-शाखाओं में बँटता है — बाईं ओर चार हस्तांतरण (new / check / tools / upgrade), दाईं ओर वे दो कमांड जो यह रिपॉज़िटरी खुद ऑर्केस्ट्रेट करता है (test की अस्थायी DSH_HOME में छह-चरणीय श्रृंखला और submit की पाँच-स्तरीय चेकर सीढ़ी); दोनों एक ही process.exitCode 0 / 1 / 2 / 3 लौटाते हैं">
 </picture>
 
-![dsh-plugin-dev का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-demo.gif)
+![dsh-plugin-dev का इलस्ट्रेटिव टर्मिनल-आउटपुट रेंडर](https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-demo.gif)
 
-*इस रिपॉज़िटरी के असली रन का एनिमेटेड रीप्ले (2026-11-21)।*
+*इस रिपॉज़िटरी के इलस्ट्रेटिव मॉकअप का एनिमेटेड रीप्ले (2026-11-21)।*
 
 ## तीन चरणों में शुरुआत
 

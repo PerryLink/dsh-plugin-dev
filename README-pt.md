@@ -44,9 +44,9 @@ O pacote se chama `dsh-plugin-dev` e o comando se chama `dsh-dev` de propósito:
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-flow-v5-light.svg" width="100%" alt="Árvore de despacho do dsh-plugin-dev: a raiz argv se abre em duas subárvores de profundidades diferentes — quatro delegações à esquerda (new / check / tools / upgrade) e os dois comandos que este repositório orquestra à direita (a cadeia de seis passos do test em um DSH_HOME temporário e a escada de cinco níveis do submit); ambas retornam um process.exitCode 0 / 1 / 2 / 3">
 </picture>
 
-![dsh-plugin-dev: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-demo.gif)
+![dsh-plugin-dev: mockup ilustrativo (saída real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-plugin-dev/main/docs/assets/dsh-plugin-dev-demo.gif)
 
-*Repetição animada de uma execução real deste repositório (2026-11-21).*
+*Repetição animada de uma mockup ilustrativo (saída real renderizada) deste repositório (2026-11-21).*
 
 ## Instalação em três passos
 
