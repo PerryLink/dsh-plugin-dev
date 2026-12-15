@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Compatibility: accept DeepSeek Harness 0.3.x in `engines.dsh` (`<0.3.0` widened to `<0.4.0-0`); 0.2.x support unchanged.
+
 ### Fixed
 
 - Docs: unify the five READMEs to the same 10 H2 sections (merge the duplicated family sections in `README-en/es/pt` and move the license last) and add the missing current-version line to all five. No code/API change.
