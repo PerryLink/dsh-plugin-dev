@@ -6,13 +6,13 @@
 
 # dsh-plugin-dev
 
-当前版本 `0.3.9`。
+当前版本 `0.3.10`。
 
 **一条命令跑完 DSH 插件从新建、自检、冒烟到发布前检查的全流程。**
 
 面向 DeepSeek Harness 插件作者的薄分发器：六个动作指向家族里已经做好的工具，装完只多一个 `dsh-dev` 可执行文件，没有配置文件，不常驻，跑完即退。
 
-最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.1`（2026-12-12）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-rc.4`（2026-12-18）。
 
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -243,7 +243,7 @@ python scripts/gen-readme-assets.py   # 写出 hero-{zh,en}-{light,dark}.webp �
 
 ## 兼容性
 
-- DeepSeek Harness：`dsh-v0.3.0-rc.1`（2026-12-13 验证）
+- DeepSeek Harness：`dsh-v0.3.0-rc.4`（2026-12-18 验证）
 - Node 与运行时要求：见 `package.json#engines`
 
 

@@ -6,13 +6,13 @@
 
 # dsh-plugin-dev
 
-Versión actual `0.3.9`.
+Versión actual `0.3.10`.
 
 **Un solo comando cubre todo el ciclo del plugin DSH: andamiaje, preflight, prueba de humo y revisión previa a la publicación.**
 
 Un despachador delgado para autores de plugins de DeepSeek Harness: seis acciones apuntan a herramientas que la familia ya publica, e instalarlo añade exactamente un ejecutable, `dsh-dev` — sin archivo de configuración, sin demonio, y sale al terminar.
 
-Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [Instalación](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -243,7 +243,7 @@ python scripts/gen-readme-assets.py   # escribe hero-{zh,en}-{light,dark}.webp y
 
 ## Compatibilidad
 
-- DeepSeek Harness: `dsh-v0.3.0-rc.1` (verificado el 2026-12-13)
+- DeepSeek Harness: `dsh-v0.3.0-rc.4` (verificado el 2026-12-18)
 - Requisitos de Node y runtime: ver `package.json#engines`
 
 ## Familia y créditos
