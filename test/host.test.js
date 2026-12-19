@@ -3,9 +3,10 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import { spawnSync } from 'node:child_process'
+import { fileURLToPath } from 'node:url'
 import test from 'node:test'
 
-const BIN = new URL('../bin/dsh-dev.js', import.meta.url).pathname
+const BIN = fileURLToPath(new URL('../bin/dsh-dev.js', import.meta.url))
 const NODE_DIR = path.dirname(process.execPath)
 
 function fixture() {
@@ -24,7 +25,9 @@ function fakeBin() {
   return bin
 }
 
-test('test drives install, dump-config, and remove in a temp DSH_HOME', () => {
+// POSIX-only: fakeBin writes /bin/sh scripts and the host probe resolves them via `which`/exec without a shell.
+// Windows has no reliable exec of extensionless shell scripts, so this host-integration case is covered on Linux/macOS.
+test('test drives install, dump-config, and remove in a temp DSH_HOME', { skip: process.platform === 'win32' ? 'POSIX shell fake-bin test; covered on Linux/macOS' : false }, () => {
   const dir = fixture()
   const bin = fakeBin()
   const log = path.join(bin, 'calls.log')

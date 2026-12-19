@@ -3,9 +3,10 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import { spawnSync } from 'node:child_process'
+import { fileURLToPath } from 'node:url'
 import test from 'node:test'
 
-const BIN = new URL('../bin/dsh-dev.js', import.meta.url).pathname
+const BIN = fileURLToPath(new URL('../bin/dsh-dev.js', import.meta.url))
 
 test('--help exits 0', () => {
   const out = spawnSync(process.execPath, [BIN, '--help'], { encoding: 'utf8' })
