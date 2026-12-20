@@ -6,7 +6,7 @@
 
 # dsh-plugin-dev
 
-Versão atual `0.3.10`.
+Versão atual `0.3.11`.
 
 **Um comando cobre todo o ciclo do plugin DSH: scaffold, preflight, teste de fumaça e checagem antes da publicação.**
 

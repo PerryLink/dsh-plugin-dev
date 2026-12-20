@@ -6,7 +6,7 @@
 
 # dsh-plugin-dev
 
-Current version `0.3.10`.
+Current version `0.3.11`.
 
 **One command covers the whole DSH plugin loop — scaffold, preflight, smoke test, pre-release check.**
 
