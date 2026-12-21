@@ -6,7 +6,7 @@
 
 # dsh-plugin-dev
 
-Versión actual `0.3.11`.
+Versión actual `0.3.12`.
 
 **Un solo comando cubre todo el ciclo del plugin DSH: andamiaje, preflight, prueba de humo y revisión previa a la publicación.**
 
