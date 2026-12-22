@@ -1,54 +1,5 @@
 [
   {
-    "path": "docs/assets/dsh-plugin-dev-demo.gif",
-    "kind": "demo",
-    "alt": "Animated dsh-plugin-dev terminal session",
-    "caption": "Illustrative mockup: generated artwork retained for external links; the README image is now the real tool-result-card screenshot.",
-    "illustrative": true
-  },
-  {
-    "path": "docs/assets/dsh-plugin-dev-flow-v5-dark.svg",
-    "kind": "structure",
-    "alt": "dsh-plugin-dev structure diagram v5 (dark)",
-    "caption": "Illustrative mockup: generated artwork retained for external links; the README image is now the real tool-result-card screenshot.",
-    "illustrative": true
-  },
-  {
-    "path": "docs/assets/dsh-plugin-dev-flow-v5-light.svg",
-    "kind": "structure",
-    "alt": "dsh-plugin-dev structure diagram v5 (light)",
-    "caption": "Illustrative mockup: generated artwork retained for external links; the README image is now the real tool-result-card screenshot.",
-    "illustrative": true
-  },
-  {
-    "path": "docs/assets/dsh-plugin-dev-hero-en-dark.webp",
-    "kind": "hero",
-    "alt": "dsh-plugin-dev generated hero banner (English, dark)",
-    "caption": "Illustrative mockup: generated artwork retained for external links; the README image is now the real tool-result-card screenshot.",
-    "illustrative": true
-  },
-  {
-    "path": "docs/assets/dsh-plugin-dev-hero-en-light.webp",
-    "kind": "hero",
-    "alt": "dsh-plugin-dev generated hero banner (English, light)",
-    "caption": "Illustrative mockup: generated artwork retained for external links; the README image is now the real tool-result-card screenshot.",
-    "illustrative": true
-  },
-  {
-    "path": "docs/assets/dsh-plugin-dev-hero-zh-dark.webp",
-    "kind": "hero",
-    "alt": "dsh-plugin-dev generated hero banner (Chinese, dark)",
-    "caption": "Illustrative mockup: generated artwork retained for external links; the README image is now the real tool-result-card screenshot.",
-    "illustrative": true
-  },
-  {
-    "path": "docs/assets/dsh-plugin-dev-hero-zh-light.webp",
-    "kind": "hero",
-    "alt": "dsh-plugin-dev generated hero banner (Chinese, light)",
-    "caption": "Illustrative mockup: generated artwork retained for external links; the README image is now the real tool-result-card screenshot.",
-    "illustrative": true
-  },
-  {
     "path": "docs/assets/dsh-plugin-dev-tool-card-2026-12-13.png",
     "kind": "tool-result-card",
     "alt": "dsh-plugin-dev real tool-result card: the bash tool-row expanded in the DeepSeek Harness Web UI, showing the genuine R1–R18 static check output of node bin/dsh-dev.js check",

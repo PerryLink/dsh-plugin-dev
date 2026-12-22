@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "插件开发",
-    "description": "DSH 插件开发流程的统一入口：一条 dsh-dev 命令把 new、check、tools、test、submit、upgrade 六个动作转交给家族既有工具，全局装一次即可。"
+    "description": "DSH 插件开发流程的统一入口：一条 dsh-dev 命令把 new、check、tools、test、submit、upgrade 六个动作转交给家族既有工具，全局装一次即可。",
+    "detail": "作为轻量 Node CLI 分发器，将 new、check、tools、upgrade 转发给家族子工具，并内置隔离 DSH_HOME 冒烟测试（test）与发布前规范检查（submit），无配置文件、运行完毕即退出。"
   }
 }

@@ -20,6 +20,7 @@
     "README-es.md",
     "README-pt.md",
     "README-hi.md",
+    "docs/*.md",
     "docs/assets/*",
     "CHANGELOG.md",
     "locale/*.json"
@@ -46,7 +47,9 @@
     "dsh-plugin",
     "deepseek-harness",
     "developer",
-    "cli"
+    "cli",
+    "scaffold",
+    "testing"
   ],
   "publishConfig": {
     "access": "public"

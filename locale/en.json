@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Plugin Dev",
-    "description": "One entry point for the DeepSeek Harness plugin development loop: dsh-dev dispatches new, check, tools, test, submit and upgrade to the family's existing tools, so one global install covers every step."
+    "description": "One entry point for the DeepSeek Harness plugin development loop: dsh-dev dispatches new, check, tools, test, submit and upgrade to the family's existing tools, so one global install covers every step.",
+    "detail": "Thin Node CLI dispatcher that delegates new, check, tools, and upgrade to sibling family tools while orchestrating isolated DSH_HOME smoke tests (test) and pre-submission checks (submit) with zero config files."
   }
 }
