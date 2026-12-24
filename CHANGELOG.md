@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.3.14] - 2026-12-24
+
+### Changed
+
+- chore(git): ignore and untrack node_modules
+- chore(deps): align dsh-plugin-ready/start/tools pins to latest local versions
+
 ## [0.3.13] - 2026-12-23
 
 - Maintenance release: sync the latest repository state, metadata and documentation.
