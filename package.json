@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-dev",
-  "version": "0.3.14",
+  "version": "0.3.15",
   "description": "One command for the DeepSeek Harness plugin developer workflow.",
   "license": "Apache-2.0",
   "type": "module",
@@ -27,7 +27,7 @@
   ],
   "engines": {
     "node": ">=24.9.0 <25",
-    "dsh": ">=0.3.0-rc.4 <0.5.0-0"
+    "dsh": ">=0.3.0-rc.4 <0.5.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
   },
   "dependencies": {
     "dsh-plugin-ready": "0.2.6",

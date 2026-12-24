@@ -7,7 +7,7 @@ One command for the full DeepSeek Harness plugin developer loop—from scaffoldi
 [简体中文](README.md) · [English](README-en.md) · [Configuration](docs/configuration.md) · [Plugin Family](docs/family.md)
 
 <!-- automd:compat -->
-**Compatibility**: DeepSeek Harness `>=0.3.0-rc.4 <0.4.0-0` · Node.js `>=24.9.0 <25` · License `Apache-2.0` · Last verified `dsh-v0.3.0-rc.4` (2026-12-18)
+**Compatibility**: DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node.js `>=24.9.0 <25` · License `Apache-2.0` · Last verified `dsh-v0.4.0-alpha.1` (2026-12-24)
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -86,7 +86,7 @@ dsh-dev submit ./my-plugin
 
 | Requirement | Supported Range |
 |---|---|
-| Target DeepSeek Harness | `>=0.3.0-rc.4 <0.4.0-0` |
+| Target DeepSeek Harness | `>=0.4.0-alpha.1 <0.5.0-0` |
 | Node.js | `>=24.9.0 <25` |
 | Runtime Form | Standalone Node ESM CLI (`bin/dsh-dev.js`) |
 

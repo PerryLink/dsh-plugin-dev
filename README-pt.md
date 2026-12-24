@@ -7,7 +7,7 @@ Um único comando para todo o ciclo de desenvolvimento de plugins do DeepSeek Ha
 [简体中文](README.md) · [English](README-en.md) · Português · [Configuração](docs/configuration.md) · [Família de plugins](docs/family.md)
 
 <!-- automd:compat -->
-**Compatibility**: DeepSeek Harness `>=0.3.0-rc.4 <0.4.0-0` · Node.js `>=24.9.0 <25` · License `Apache-2.0` · Last verified `dsh-v0.3.0-rc.4` (2026-12-18)
+**Compatibility**: DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node.js `>=24.9.0 <25` · License `Apache-2.0` · Last verified `dsh-v0.4.0-alpha.1` (2026-12-24)
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -86,7 +86,7 @@ dsh-dev submit ./my-plugin
 
 | Requisito | Faixa suportada |
 |---|---|
-| DeepSeek Harness de destino | `>=0.3.0-rc.4 <0.4.0-0` |
+| DeepSeek Harness de destino | `>=0.4.0-alpha.1 <0.5.0-0` |
 | Node.js | `>=24.9.0 <25` |
 | Forma de execução | CLI independente Node ESM (`bin/dsh-dev.js`) |
 

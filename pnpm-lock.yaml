@@ -9,36 +9,36 @@ importers:
   .:
     dependencies:
       dsh-plugin-ready:
-        specifier: 0.2.2
-        version: 0.2.2
+        specifier: 0.2.6
+        version: 0.2.6
       dsh-plugin-start:
-        specifier: 0.2.1
-        version: 0.2.1
+        specifier: 0.2.10
+        version: 0.2.10
       dsh-plugin-tools:
-        specifier: 0.2.2
-        version: 0.2.2
+        specifier: 0.2.15
+        version: 0.2.15
 
 packages:
 
-  dsh-plugin-ready@0.2.2:
-    resolution: {integrity: sha512-ORsvtQgqi17/HlJn4697UvwtWfleGTrUlDmOeNbpDeYMtCqRePYx0hkHsqEmo4ww391ngHrxgUMcWvDtuD8IWQ==}
-    engines: {node: '>=20'}
+  dsh-plugin-ready@0.2.6:
+    resolution: {integrity: sha512-dZZZdVH98MkC5b7ey1SKvXLCREsB8too2bNND1q58Brse9zkNCGSxAI7fpWbWrb0I4UBNzpAL0eBoZDwMTlqDQ==}
+    engines: {node: '>=24.9.0 <25'}
     hasBin: true
 
-  dsh-plugin-start@0.2.1:
-    resolution: {integrity: sha512-p9o0KEyFmwsuznzlB69Jq9Bil1r/o/pjin6Fc+QrMfyfPAI78mUANGqOu8nt551HgJp8lquILxMBO1zPfQtUpg==}
-    engines: {node: '>=20'}
+  dsh-plugin-start@0.2.10:
+    resolution: {integrity: sha512-MMukCI8dZHzFzrPzLowNaAQpKNmIbBWP9EEk9RrH2K3ZjZY4Dt841z0qIXyntmVZ83cfM3TRVQ6flfVBCfcQQg==}
+    engines: {node: '>=24.9.0 <25'}
     hasBin: true
 
-  dsh-plugin-tools@0.2.2:
-    resolution: {integrity: sha512-EtuTjFRNCw/ZbLDsHCDPN0xqYeMrHAPwQpY6lAskow8YoisojHIz7NQXWbedObcuwEZtuAx7COFevdZ/AbAesg==}
-    engines: {node: '>=20'}
+  dsh-plugin-tools@0.2.15:
+    resolution: {integrity: sha512-BZywtxLM3ui/xOVsw4/B0WoNSyrt4NK9VGMCvc9nh3LE4jcTiePcjXNFuWZH9NI1TJdZHM39KEyfAmejObuJiA==}
+    engines: {dsh: '>=0.3.0-rc.4 <0.4.0-0', node: '>=24.9.0 <25'}
     hasBin: true
 
 snapshots:
 
-  dsh-plugin-ready@0.2.2: {}
+  dsh-plugin-ready@0.2.6: {}
 
-  dsh-plugin-start@0.2.1: {}
+  dsh-plugin-start@0.2.10: {}
 
-  dsh-plugin-tools@0.2.2: {}
+  dsh-plugin-tools@0.2.15: {}

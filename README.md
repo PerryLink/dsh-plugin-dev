@@ -7,7 +7,7 @@
 [简体中文](README.md) · [English](README-en.md) · [配置说明](docs/configuration.md) · [插件家族](docs/family.md)
 
 <!-- automd:compat -->
-**兼容性**：DeepSeek Harness `>=0.3.0-rc.4 <0.4.0-0` · Node.js `>=24.9.0 <25` · 许可证 `Apache-2.0` · 最近核验 `dsh-v0.3.0-rc.4`（2026-12-18）
+**兼容性**：DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node.js `>=24.9.0 <25` · 许可证 `Apache-2.0` · 最近核验 `dsh-v0.4.0-alpha.1`（2026-12-24）
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -86,7 +86,7 @@ dsh-dev submit ./my-plugin
 
 | 维度 | 要求 |
 |---|---|
-| 目标 DeepSeek Harness | `>=0.3.0-rc.4 <0.4.0-0` |
+| 目标 DeepSeek Harness | `>=0.4.0-alpha.1 <0.5.0-0` |
 | Node.js | `>=24.9.0 <25` |
 | 运行形态 | 独立 Node ESM CLI（`bin/dsh-dev.js`） |
 
