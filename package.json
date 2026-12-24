@@ -30,9 +30,9 @@
     "dsh": ">=0.3.0-rc.4 <0.4.0-0"
   },
   "dependencies": {
-    "dsh-plugin-ready": "0.2.2",
-    "dsh-plugin-start": "0.2.1",
-    "dsh-plugin-tools": "0.2.2"
+    "dsh-plugin-ready": "0.2.6",
+    "dsh-plugin-start": "0.2.10",
+    "dsh-plugin-tools": "0.2.15"
   },
   "repository": {
     "type": "git",
