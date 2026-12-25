@@ -7,7 +7,7 @@
 [简体中文](README.md) · [English](README-en.md) · हिन्दी · [कॉन्फ़िगरेशन](docs/configuration.md) · [प्लगइन परिवार](docs/family.md)
 
 <!-- automd:compat -->
-**Compatibility**: DeepSeek Harness `>=0.3.0-rc.4 <0.4.0-0` · Node.js `>=24.9.0 <25` · License `Apache-2.0` · Last verified `dsh-v0.3.0-rc.4` (2026-12-18)
+**Compatibility**: DeepSeek Harness `>=0.3.0-rc.4 <0.5.0-0` · Node.js `>=24.9.0 <25` · License `Apache-2.0` · Last verified `dsh-v0.3.0-rc.4` (2026-12-18)
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -86,7 +86,7 @@ dsh-dev submit ./my-plugin
 
 | आवश्यकता | समर्थित सीमा |
 |---|---|
-| लक्षित DeepSeek Harness | `>=0.3.0-rc.4 <0.4.0-0` |
+| लक्षित DeepSeek Harness | `>=0.3.0-rc.4 <0.5.0-0` |
 | Node.js | `>=24.9.0 <25` |
 | रनटाइम रूप | स्टैंडअलोन Node ESM CLI (`bin/dsh-dev.js`) |
 
