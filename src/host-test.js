@@ -87,10 +87,14 @@ export function testDrive(dir, options = {}) {
   } finally {
     fs.rmSync(temp, { recursive: true, force: true })
   }
+  const verProbe = spawnSync('dsh', ['--version'], { encoding: 'utf8', timeout: 5000, env })
+  const dshVersion = verProbe.status === 0 && typeof verProbe.stdout === 'string' && verProbe.stdout.trim()
+    ? `dsh ${verProbe.stdout.trim().split(/\r?\n/u)[0]}`
+    : 'dsh (version not captured by this probe)'
   const evidence = makeEvidence({
     kind: 'host-install',
     subject: { repo: target, version: pkg.version ?? null, commit: null },
-    host: 'dsh (version not captured by this probe)',
+    host: dshVersion,
     command: commands.map(c => c.command).join(' ; '),
     status: status === 'pass-with-warnings' ? 'pass' : status,
     startedAt: new Date().toISOString(),
