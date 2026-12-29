@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "外掛開發",
+    "description": "DSH 外掛開發流程的統一入口：一條 dsh-dev 命令把 new、check、tools、test、submit、upgrade 六個動作轉交給家族既有工具，全域安裝一次即可。",
+    "detail": "作為輕量 Node CLI 分發器，將 new、check、tools、upgrade 轉發給家族子工具，並內建隔離 DSH_HOME 冒煙測試（test）與發布前規範檢查（submit），無設定檔、執行完畢即退出。"
+  }
+}

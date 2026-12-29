@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "プラグイン開発",
+    "description": "DeepSeek Harness プラグイン開発ループの統一エントリポイント：dsh-dev が new / check / tools / test / submit / upgrade を既存の関連ツールへ振り分け、1 回のグローバル導入で全工程をカバーします。",
+    "detail": "new / check / tools / upgrade を兄弟ツールへ委譲しつつ、隔離 DSH_HOME でのスモークテスト（test）と提出前チェック（submit）を設定ファイル不要で実行する軽量 Node CLI ディスパッチャ。"
+  }
+}

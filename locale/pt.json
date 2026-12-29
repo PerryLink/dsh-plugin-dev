@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Desenvolvimento de plugins",
+    "description": "Ponto de entrada único para o ciclo de desenvolvimento de plugins DeepSeek Harness: dsh-dev encaminha new, check, tools, test, submit e upgrade para as ferramentas existentes da família com uma única instalação global.",
+    "detail": "Despachante leve em Node CLI que delega new, check, tools e upgrade às ferramentas irmãs, orquestrando testes smoke isolados em DSH_HOME (test) e verificações pré-envio (submit) sem arquivos de configuração."
+  }
+}

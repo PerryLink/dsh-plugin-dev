@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plugin-Entwicklung",
+    "description": "Zentraler Einstiegspunkt für die DeepSeek-Harness-Plugin-Entwicklung: dsh-dev delegiert new, check, tools, test, submit und upgrade an bestehende Werkzeuge der Familie – eine globale Installation deckt jeden Schritt ab.",
+    "detail": "Schlanker Node-CLI-Dispatcher, der new, check, tools und upgrade an Schwestertools weiterleitet und isolierte DSH_HOME-Smoke-Tests (test) sowie Vorabprüfungen vor dem Einreichen (submit) ganz ohne Konfigurationsdateien steuert."
+  }
+}
