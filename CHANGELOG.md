@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.3.17] - 2026-12-29
+
+- docs: clarify the naming split between this npm `dsh-plugin-dev` package and the bundled `dsh-plugin-dev` CLI inside `dsh-primer`, and normalize the marketplace install section.
+
 ## [0.3.16] - 2026-12-27
 
 - Compatibility: support DeepSeek Harness `0.4.0-rc.1` and Node `>=24.9.0 <25 || >=26.13.1`.

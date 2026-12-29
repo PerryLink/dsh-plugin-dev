@@ -27,6 +27,8 @@
 
 `dsh-plugin-dev`（命令行入口 `dsh-dev`）是面向 DSH 插件作者的轻量统一分发器：将 `new`、`check`、`tools`、`upgrade` 四个动作转交给家族既有工具，并在本仓内置隔离 `DSH_HOME` 冒烟测试（`test`）与五级发布前检查（`submit`）。它是普通的 Node 命令行工具，无配置文件、不常驻宿主进程，跑完即退。
 
+> **命名消歧**：本仓库发布在 npm 的包名是 `dsh-plugin-dev`、CLI 命令名是 `dsh-dev`；而知识库插件 `dsh-primer` 内部也附带了一个名为 `dsh-plugin-dev` 的离线 CLI（用于 `seams` / `compat` 查询），二者职责互补、互不冲突。
+
 社区工具，与 DeepSeek 官方无关。唯一仓库：[PerryLink/dsh-plugin-dev](https://github.com/PerryLink/dsh-plugin-dev)（[Gitee 镜像](https://gitee.com/perrylink/dsh-plugin-dev)）。
 
 ## 快速上手
