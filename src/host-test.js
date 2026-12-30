@@ -11,11 +11,11 @@ function hash(text) {
 
 function has(command) {
   const which = process.platform === 'win32' ? 'where' : 'which'
-  return spawnSync(which, [command], { encoding: 'utf8', timeout: 3000 }).status === 0
+  return spawnSync(which, [command], { encoding: 'utf8', timeout: 3000, windowsHide: true }).status === 0
 }
 
 function run(command, args, env, timeout = 120_000) {
-  const r = spawnSync(command, args, { encoding: 'utf8', timeout, env })
+  const r = spawnSync(command, args, { encoding: 'utf8', timeout, env, windowsHide: true })
   return {
     command: [command, ...args].join(' '),
     exit: r.status,
@@ -69,7 +69,7 @@ export function testDrive(dir, options = {}) {
       if (dump.exit !== 0) status = 'fail'
     }
     if (options.boot) {
-      const bootRun = spawnSync('dsh', ['--profile', profile, '--no-open', '--port', '0'], { encoding: 'utf8', timeout: 30_000, env })
+      const bootRun = spawnSync('dsh', ['--profile', profile, '--no-open', '--port', '0'], { encoding: 'utf8', timeout: 30_000, env, windowsHide: true })
       const url = (bootRun.stdout || '').match(/https?:\/\/127\.0\.0\.1:\d+[^\s]*/)?.[0] ?? null
       boot = {
         command: 'dsh --profile ' + profile + ' --no-open --port 0',
@@ -87,7 +87,7 @@ export function testDrive(dir, options = {}) {
   } finally {
     fs.rmSync(temp, { recursive: true, force: true })
   }
-  const verProbe = spawnSync('dsh', ['--version'], { encoding: 'utf8', timeout: 5000, env })
+  const verProbe = spawnSync('dsh', ['--version'], { encoding: 'utf8', timeout: 5000, env, windowsHide: true })
   const dshVersion = verProbe.status === 0 && typeof verProbe.stdout === 'string' && verProbe.stdout.trim()
     ? `dsh ${verProbe.stdout.trim().split(/\r?\n/u)[0]}`
     : 'dsh (version not captured by this probe)'

@@ -2,12 +2,12 @@
 
 一条命令跑完 DeepSeek Harness 插件从新建、自检、工具链盘点、隔离冒烟到发布前检查与升级改造的全流程。
 
-[![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE) [![npm](https://img.shields.io/npm/v/dsh-plugin-dev?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-plugin-dev) [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-plugin-dev/test.yml?branch=main&label=CI&style=flat-square&labelColor=2B3245)](https://github.com/PerryLink/dsh-plugin-dev/actions/workflows/test.yml) [![Node](https://img.shields.io/badge/node-%3E%3D24.9.0-339933?style=flat-square&labelColor=2B3245)](#兼容性) [![Gitee](https://img.shields.io/badge/Gitee-mirror-C71D23?style=flat-square&labelColor=2B3245&logo=gitee)](https://gitee.com/perrylink/dsh-plugin-dev)
+[![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE) [![npm](https://img.shields.io/npm/v/dsh-plugin-dev?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-plugin-dev) [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-plugin-dev/test.yml?branch=main&label=CI&style=flat-square&labelColor=2B3245)](https://github.com/PerryLink/dsh-plugin-dev/actions/workflows/test.yml) [![Node](https://img.shields.io/badge/node-%5E24.22.3%20%7C%7C%20%3E%3D26.13.1-339933?style=flat-square&labelColor=2B3245)](#兼容性) [![Gitee](https://img.shields.io/badge/Gitee-mirror-C71D23?style=flat-square&labelColor=2B3245&logo=gitee)](https://gitee.com/perrylink/dsh-plugin-dev)
 
 **简体中文** · [繁體中文](README-zh-TW.md) · [English](README-en.md) · [Français](README-fr.md) · [Русский](README-ru.md) · [Español](README-es.md) · [Português](README-pt.md) · [Deutsch](README-de.md) · [日本語](README-ja.md) · [हिन्दी](README-hi.md) · [配置说明](docs/configuration.md) · [插件家族](docs/family.md)
 
 <!-- automd:compat -->
-**兼容性**：DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node.js `>=24.9.0 <25 || >=26.13.1` · 许可证 `Apache-2.0` · 最近核验 `dsh-v0.4.0-rc.1`（2026-12-24）
+**兼容性**：DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0`（已对齐 `0.4.1-alpha.1`）· Node.js `^24.22.3 || >=26.13.1` · 许可证 `Apache-2.0` · 最近核验 `dsh-v0.4.1-alpha.1`（2026-12-29）
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -21,7 +21,7 @@
 
 ### 装完后第一句试试
 
-> 使用 dsh-plugin-dev 对当前工作区执行一次快速检查并输出结构化摘要。
+> 在终端运行 `dsh-dev check .` 执行 R1–R18 静态检查，或运行 `dsh-dev test .` 在隔离 `DSH_HOME` 中做安装冒烟。
 
 ## 简介
 
@@ -98,8 +98,8 @@ dsh-dev submit ./my-plugin
 
 | 维度 | 要求 |
 |---|---|
-| 目标 DeepSeek Harness | `>=0.4.0-rc.1 <0.5.0-0` |
-| Node.js | `>=24.9.0 <25 || >=26.13.1` |
+| 目标 DeepSeek Harness | `>=0.4.0-rc.1 <0.5.0-0`（已对齐 `0.4.1-alpha.1`） |
+| Node.js | `^24.22.3 \|\| >=26.13.1` |
 | 运行形态 | 独立 Node ESM CLI（`bin/dsh-dev.js`） |
 
 ## 扩展与进阶

@@ -108,7 +108,7 @@ export function submit({ dir, standards, meta: metaFile, hostEvidence: hostFile,
     if (host) args.push('--host-evidence', host)
     if (hostVersion) args.push('--host-version', hostVersion)
     if (json) args.push('--format', 'json')
-    const r = spawnSync(process.execPath, args, { stdio: 'inherit' })
+    const r = spawnSync(process.execPath, args, { stdio: 'inherit', windowsHide: true })
     return r.status ?? 1
   }
   const meta = metaFile ? readJson(path.resolve(metaFile)) : null

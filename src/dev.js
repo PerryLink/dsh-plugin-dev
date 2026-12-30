@@ -75,14 +75,14 @@ export async function main(argv) {
     return submit({ dir, standards, meta, hostEvidence: host, hostVersion, json })
   }
   if (command === 'upgrade') {
-    const probe = spawnSync(process.platform === 'win32' ? 'where' : 'which', ['dsh-codemod'], { encoding: 'utf8', timeout: 3000 })
+    const probe = spawnSync(process.platform === 'win32' ? 'where' : 'which', ['dsh-codemod'], { encoding: 'utf8', timeout: 3000, windowsHide: true })
     if (probe.status !== 0) {
       console.error('dsh-dev upgrade: install dsh-codemod, then retry:')
       console.error('  npm i -g dsh-codemod')
       console.error('  npx dsh-codemod .')
       return 3
     }
-    const run = spawnSync('dsh-codemod', rest, { stdio: 'inherit' })
+    const run = spawnSync('dsh-codemod', rest, { stdio: 'inherit', windowsHide: true })
     return run.status ?? 1
   }
   console.error(`unknown command: ${command}`)
